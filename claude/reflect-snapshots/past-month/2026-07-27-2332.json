@@ -1,0 +1,345 @@
+{
+  "period": "2026-07",
+  "status": "ok",
+  "data": {
+    "period": "July 2026",
+    "heroTitle": "Building the infrastructure you'll need before you need it.",
+    "heroBody": "Most of this month went into AT Proto plumbing — PDS deployment on Uberspace, disaster recovery runbooks, rotation key backup architecture, account delegation on Tranquil PDS — with Claude as a research partner you'd check your own reading against. Licensing reviews for Recap Time Squad, a cross-posting script for Leaflet-to-Medium/Substack, and the bus factor survey idea ran alongside. Even the non-technical threads (IP law, fandom lore, the substance-over-form conversation) followed the same working pattern: you'd arrive with a specific question and a stack of links, then stay to pressure-test what came back.",
+    "stats": [
+      {
+        "n": "24 min",
+        "label": "Median session",
+        "sublabel": "across 26 conversations"
+      },
+      {
+        "n": "Tuesday",
+        "label": "Most active day",
+        "sublabel": "around 10 AM PHT"
+      },
+      {
+        "n": "11",
+        "label": "Days active",
+        "sublabel": "out of 31 in July"
+      }
+    ],
+    "topics": [
+      {
+        "id": "atproto-infra",
+        "title": "AT Proto infrastructure",
+        "description": "PDS deployment, disaster recovery, rotation keys, account delegation, did:plc for services",
+        "percent": 31
+      },
+      {
+        "id": "open-source-governance",
+        "title": "Open-source governance",
+        "description": "Licensing policy, DCO review, bus factor research, trademark and protocol politics",
+        "percent": 23
+      },
+      {
+        "id": "academic-career",
+        "title": "School and career planning",
+        "description": "Grade review, elective tracks, TESDA course, AI fluency curriculum, subscription pricing",
+        "percent": 19
+      },
+      {
+        "id": "tooling-workflows",
+        "title": "Dev tooling and workflows",
+        "description": "Cross-posting script, memory audit skill, source-check skill, MCP integrations, personal user manual",
+        "percent": 19
+      },
+      {
+        "id": "misc-research",
+        "title": "Research and reference",
+        "description": "AI-generated content IP law, Anthropic Economic Index, C2PA metadata, fandom lore, language questions",
+        "percent": 8
+      }
+    ],
+    "aboutYourTime": [
+      {
+        "title": "The DR runbook isn't theoretical — you're testing it on throwaway DIDs first.",
+        "body": "Across four separate conversations you built out rotation key backup strategy, Postgres dump scheduling, the 72-hour nullification window, and the Margin.at lost-key scenario — each one a distinct failure mode rehearsed before going live on Uberspace."
+      },
+      {
+        "title": "Licensing and governance keep coming back as something you want nailed down.",
+        "body": "The Recap Time Squad DCO review, the AI-generated content ownership thread, the CC0-vs-CC-BY-SA fallback question, and the AT Proto trademark conversation all circled the same concern: who actually owns what, and what happens when the answer is unclear."
+      },
+      {
+        "title": "You're building skills and tooling for how you work, not just what you work on.",
+        "body": "The memory audit skill, the source-check skill, the personal user manual integration, and the Leaflet cross-posting script are all process infrastructure — things that make the next task easier rather than finishing a specific one."
+      }
+    ],
+    "worthThinkingAbout": [
+      {
+        "title": "Most of your building this month was prep, not ship.",
+        "body": "DR runbooks, backup architecture, licensing docs, skills, a cross-posting script — almost all of it is infrastructure for future work rather than finished output. The Tranquil PDS isn't live yet, the bus factor survey is still \"thinking out loud,\" the licensing policy is still a working draft.",
+        "action": "reflect",
+        "prompt": "building versus shipping pattern"
+      }
+    ],
+    "expandingYourSkills": [
+      {
+        "skill": "delegation",
+        "title": "Research goes to Claude, but the architecture stays yours.",
+        "body": "You'd send Claude into a codebase or a legal question and use what came back as input — the Tranquil PDS delegation module, the IPOPHL disclosure rules, the Medium API token freeze — then make the structural call yourself, like choosing CC0 over CC-BY-SA or splitting the DR runbook into three separate recovery tracks.",
+        "action": null,
+        "prompt": null
+      },
+      {
+        "skill": "description",
+        "title": "Every conversation opens with links, context, and what you want to walk away with.",
+        "body": "The PDS deployment thread, the licensing review, the bus factor research, the cross-posting script — each one arrived with URLs, screenshots, and a stated target before any work started. A project holding your standard opener (setup, links, constraint, target) would save the re-stating.",
+        "action": "copy-prompt",
+        "prompt": "Here's my setup: [current state, links to relevant repos/docs/threads]. Here's what I've already tried or read: [prior art]. Here's my constraint: [budget, timeline, or dependency]. What I want to walk away with: [specific deliverable or decision]."
+      },
+      {
+        "skill": "discernment",
+        "title": "You correct Claude mid-conversation when the facts don't match your screen.",
+        "body": "The Google AI Plus 2TB tier that didn't show up on the marketing page but existed in your actual downgrade options, the Tranquil PDS delegation flow you confirmed was plain OAuth after testing it yourself, the Medium API token freeze that killed half the cross-posting script — each time you'd come back with a screenshot or a test result and say what was wrong.",
+        "action": null,
+        "prompt": null
+      },
+      {
+        "skill": "diligence",
+        "title": "Commit messages, license headers, and disclosure aren't afterthoughts in your workflow.",
+        "body": "The source-check skill codifies it — Conventional Commits formatting, license-header checks, AI-use disclosure in PRs — and the licensing thread ended with you noting that documenting your own judgment calls is what establishes authorship under IPOPHL rules. A skill that runs the source-check trigger examples against real diffs would confirm the false-positive reduction you built.",
+        "action": "create-skill",
+        "prompt": "source-check trigger testing"
+      }
+    ],
+    "supportNote": null,
+    "dailyActivity": [
+      {
+        "date": "Jul 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 14 2026",
+        "conversations": 2,
+        "sessionMinutes": 277,
+        "turns": 8.5
+      },
+      {
+        "date": "Jul 15 2026",
+        "conversations": 5,
+        "sessionMinutes": 747,
+        "turns": 4.2
+      },
+      {
+        "date": "Jul 16 2026",
+        "conversations": 1,
+        "sessionMinutes": 25,
+        "turns": 8
+      },
+      {
+        "date": "Jul 17 2026",
+        "conversations": 1,
+        "sessionMinutes": 0,
+        "turns": 1
+      },
+      {
+        "date": "Jul 18 2026",
+        "conversations": 3,
+        "sessionMinutes": 147,
+        "turns": 3
+      },
+      {
+        "date": "Jul 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 20 2026",
+        "conversations": 3,
+        "sessionMinutes": 33,
+        "turns": 3.7
+      },
+      {
+        "date": "Jul 21 2026",
+        "conversations": 4,
+        "sessionMinutes": 277,
+        "turns": 3.5
+      },
+      {
+        "date": "Jul 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 23 2026",
+        "conversations": 3,
+        "sessionMinutes": 484,
+        "turns": 4.3
+      },
+      {
+        "date": "Jul 24 2026",
+        "conversations": 1,
+        "sessionMinutes": 19,
+        "turns": 5
+      },
+      {
+        "date": "Jul 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 26 2026",
+        "conversations": 2,
+        "sessionMinutes": 248,
+        "turns": 3.5
+      },
+      {
+        "date": "Jul 27 2026",
+        "conversations": 1,
+        "sessionMinutes": 9,
+        "turns": 2
+      },
+      {
+        "date": "Jul 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Jul 31 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      }
+    ]
+  },
+  "markdown": null,
+  "usageStats": {
+    "conversationCount": 26,
+    "coworkCount": 0,
+    "daysActive": 11,
+    "medianSessionMinutes": 24,
+    "peakHour": 10,
+    "peakDay": 2,
+    "hourlyCounts": [
+      3,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      2,
+      4
+    ],
+    "dailyCounts": [
+      2,
+      4,
+      6,
+      5,
+      4,
+      2,
+      3
+    ],
+    "totalSessionMinutes": null
+  },
+  "reflectionUuid": "dd9f9f39-f1b8-4876-96b3-5c73c9df941d"
+}
