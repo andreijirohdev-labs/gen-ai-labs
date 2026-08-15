@@ -1,0 +1,345 @@
+{
+  "period": "2026-08",
+  "status": "ok",
+  "data": {
+    "period": "August 2026",
+    "heroTitle": "Building the scaffolding around your own projects.",
+    "heroBody": "Most of August went into the infrastructure underneath your work — pricing out storage for your PDS, debugging email deliverability on your Asteroid, setting up GitLab MCP connectors, canvassing ThinkPads for the next daily driver. You used Claude as a researcher and fact-checker across all of it, handing off the lookup-heavy parts (IRS nonprofit law, FCRA sub-granting bans, R2 vs. Tigris pricing math, Uberspace cert-chain diagnosis) and keeping the decisions with yourself. A two-part blog series on AI use and disclosure started taking shape alongside the infra work, with five case studies roughed out across a single long conversation.",
+    "stats": [
+      {
+        "n": "16",
+        "label": "Conversations",
+        "sublabel": "across 9 active days"
+      },
+      {
+        "n": "23 min",
+        "label": "Median session",
+        "sublabel": ""
+      },
+      {
+        "n": "Thursday ~1 AM",
+        "label": "Most active",
+        "sublabel": "3 conversations after midnight"
+      }
+    ],
+    "topics": [
+      {
+        "id": "infra-and-self-hosting",
+        "title": "Infrastructure and self-hosting",
+        "description": "R2/Tigris pricing, email TLS debugging, GitLab MCP OAuth, PDS blob storage planning",
+        "percent": 31
+      },
+      {
+        "id": "nonprofit-and-fiscal-sponsorship",
+        "title": "Nonprofit and fiscal sponsorship",
+        "description": "Philippine nonprofit registries, IRS 501(c)(3) for open-source orgs, FCRA and HCB in India",
+        "percent": 19
+      },
+      {
+        "id": "ai-disclosure-blog-series",
+        "title": "The AI disclosure blog series",
+        "description": "Hank Green, TailTag, classroom rawdogging, ableism framing, and your own practice",
+        "percent": 19
+      },
+      {
+        "id": "resume-and-career",
+        "title": "Resume and Sifa.id updates",
+        "description": "Alpine gh maintainership framing, language proficiency tiers, Involvement vs Projects taxonomy",
+        "percent": 19
+      },
+      {
+        "id": "language-and-research",
+        "title": "Language, slang, and current events",
+        "description": "Idiom usage, Pax Silica debate, IHRA vs Jerusalem Declaration, ThinkPad upgrade planning",
+        "percent": 12
+      }
+    ],
+    "aboutYourTime": [
+      {
+        "title": "Keep sorting out the legal scaffolding for Recap Time Squad.",
+        "body": "Philippine nonprofit registries, IRS open-source denials, FCRA sub-granting bans, the Raft Foundation outreach, and the HCB fiscal-sponsorship holding pattern all came up across three separate conversations."
+      },
+      {
+        "title": "Keep working toward the AI disclosure blog series.",
+        "body": "You roughed out five case studies in one session — Green, TailTag, classroom rawdogging, the psychosis-risk research, and your own blogroll frontend — and mapped them onto a two-part structure."
+      },
+      {
+        "title": "Keep canvassing the next daily driver.",
+        "body": "You walked through Kaby Lake R vs. Ryzen/Core Ultra, battery replacement pricing, and LD Raidmax's budget tiers in a single thread, with the T480/T490 and T14 Gen 4/5 still on the shortlist."
+      }
+    ],
+    "worthThinkingAbout": [
+      {
+        "title": "Most of your longest sessions were research, not building.",
+        "body": "The R2/Tigris pricing thread, the nonprofit-law deep dive, and the AI disclosure brainstorm each ran well past the 23-minute median — all three were lookup and framing work, not shipping code or publishing a draft.",
+        "action": "reflect",
+        "prompt": "research versus shipping pattern"
+      }
+    ],
+    "expandingYourSkills": [
+      {
+        "skill": "delegation",
+        "title": "Research goes to Claude, but the structural calls stay with you.",
+        "body": "You'd hand off the IRS policy lookup, the FCRA sub-granting mechanics, and the R2-vs-Tigris pricing math, then decide what to do with the answers yourself — the Raft Foundation outreach, the fiscal-sponsorship holding pattern, and the PDS storage pick all stayed yours.",
+        "action": "create-project",
+        "prompt": "pds self-hosting decisions"
+      },
+      {
+        "skill": "description",
+        "title": "Your setup context arrives in one paste, every time.",
+        "body": "The KDE Plasma specs dump, the MTA-STS config file, the openssl output, the MX dig lookup, the OAuth scope string — each conversation opened with the raw diagnostic artifact so Claude could start where the problem actually was.",
+        "action": "copy-prompt",
+        "prompt": "When I paste a config file, diagnostic output, or error log, start from what it says — not from general troubleshooting steps. Ask me for the missing pieces before guessing."
+      },
+      {
+        "skill": "discernment",
+        "title": "You catch the source before you trust the claim.",
+        "body": "You flagged the Psychology Today piece as a therapist's blog built on one case, caught that the second link wasn't about AI at all, and noted the Duolingo app Score isn't the Duolingo English Test before the CEFR conversion could mislead your resume.",
+        "action": null,
+        "prompt": null
+      },
+      {
+        "skill": "diligence",
+        "title": "The Alpine handoff MR comment said what most maintainers leave unsaid.",
+        "body": "You wrote the burnout and the AWOL directly into the public merge request comment on aports !103818, then framed it on your resume as a past role with a planned return — the disclosure was in your own words, not prompted.",
+        "action": "copy-prompt",
+        "prompt": "When I describe a role I've stepped back from, frame it as a past role with honest context — not a gap to hide. Use my own words for the reason."
+      }
+    ],
+    "supportNote": null,
+    "dailyActivity": [
+      {
+        "date": "Aug 1 2026",
+        "conversations": 1,
+        "sessionMinutes": 2,
+        "turns": 1
+      },
+      {
+        "date": "Aug 2 2026",
+        "conversations": 2,
+        "sessionMinutes": 241,
+        "turns": 4
+      },
+      {
+        "date": "Aug 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 6 2026",
+        "conversations": 3,
+        "sessionMinutes": 282,
+        "turns": 3
+      },
+      {
+        "date": "Aug 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 8 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 7
+      },
+      {
+        "date": "Aug 9 2026",
+        "conversations": 1,
+        "sessionMinutes": 130,
+        "turns": 4
+      },
+      {
+        "date": "Aug 10 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 3
+      },
+      {
+        "date": "Aug 11 2026",
+        "conversations": 3,
+        "sessionMinutes": 266,
+        "turns": 2.3
+      },
+      {
+        "date": "Aug 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 13 2026",
+        "conversations": 2,
+        "sessionMinutes": 11,
+        "turns": 1.5
+      },
+      {
+        "date": "Aug 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 15 2026",
+        "conversations": 2,
+        "sessionMinutes": 16,
+        "turns": 2.5
+      },
+      {
+        "date": "Aug 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      },
+      {
+        "date": "Aug 31 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null
+      }
+    ]
+  },
+  "markdown": null,
+  "usageStats": {
+    "conversationCount": 16,
+    "coworkCount": 0,
+    "daysActive": 9,
+    "medianSessionMinutes": 23,
+    "peakHour": 1,
+    "peakDay": 4,
+    "hourlyCounts": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "dailyCounts": [
+      3,
+      1,
+      3,
+      0,
+      5,
+      0,
+      4
+    ],
+    "totalSessionMinutes": null
+  },
+  "reflectionUuid": "28c9204e-9f69-4900-9671-a06fe16d92f7"
+}
