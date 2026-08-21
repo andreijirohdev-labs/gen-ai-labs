@@ -6,10 +6,10 @@
 
 ## AI disclosure
 
-This personal AI policy is written by hand as humanely as possible, both based on his research with help
-from both Gemini and Claude, personal field notes and archives throughout the internet regarding the gen AI use
-discourse, as well as his experience in using generative AI tools and apps not as replacement for human creativity
-but as force-multiplier and executive functioning assistive/automation tool for an autistic middle-child in the
+This personal AI policy is written by hand, as humanly as possible. It is based on my research, informed
+by conversations with Gemini and Claude, my personal field notes, and archived material from across the internet
+about the generative AI use discourse, as well as my experience using generative AI tools and apps not as a replacement
+for human creativity but as a force-multiplier and executive-functioning assistive/automation tool for an autistic person in
 Filipino society.
 
 Note that while disagreements on how gen AI is both developed and used is normally fine, but harassment and bullying
