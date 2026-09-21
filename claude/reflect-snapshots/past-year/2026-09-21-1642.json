@@ -1,0 +1,2720 @@
+{
+  "period": "2025-10:2026-09",
+  "status": "ok",
+  "data": {
+    "period": "Hulyo 2025 – Setyembre 2026",
+    "heroTitle": "Lahat ng paperwork, lahat ng protocol, lahat ikaw.",
+    "heroBody": "Scholarship applications, DNS delegation, PDS disaster recovery, PWD ID renewal, NixOS configs, employment contracts, grading-scale conversions, fiscal sponsorship law, Leaflet migration planning, LGU renewal logistics, Flatpak font fixes, Git credential plumbing, subscription billing math, open-source licensing drafts, and a two-part blog series still in outline. You used Claude mostly as a researcher and a second pair of eyes on documents before they left your hands — the pattern across months is draft-then-verify, not generate-then-ship. Almost everything here involved a real institution on the other end: OWWA, STI registrar, MYDO, Cloudflare, deSEC, Google One support, RWO3. The work is yours; Claude held the clipboard.",
+    "stats": [
+      {
+        "n": "87",
+        "label": "Conversations",
+        "sublabel": "51 active days"
+      },
+      {
+        "n": "133 min",
+        "label": "Median session",
+        "sublabel": "Over 2 hours typical"
+      },
+      {
+        "n": "Saturday 23:00",
+        "label": "Most active",
+        "sublabel": "Late-night weekend sessions"
+      }
+    ],
+    "topics": [
+      {
+        "id": "scholarship-and-school-admin",
+        "title": "Scholarship and school paperwork",
+        "description": "OWWA EDSP application, LGU renewal, grading-scale conversion, registrar requests, STI policies",
+        "percent": 25
+      },
+      {
+        "id": "nixos-and-homelab",
+        "title": "NixOS, homelab, and self-hosting",
+        "description": "Unfree packages, Flatpak font fixes, Git credentials, Cloudflare Tunnel SSH, Anubis, PDS deploy",
+        "percent": 22
+      },
+      {
+        "id": "open-source-and-rts",
+        "title": "Open-source work and Recap Time Squad",
+        "description": "Bus factor research, fiscal sponsorship, CC-BY-SA drafts, DCO, non-profit law, Leaflet migration",
+        "percent": 18
+      },
+      {
+        "id": "subscriptions-and-pricing",
+        "title": "Subscription and pricing decisions",
+        "description": "Google AI Pro vs Plus, YouTube Premium, GitHub Sponsors tiers, Uberspace billing, Zed Pro",
+        "percent": 15
+      },
+      {
+        "id": "ai-discourse-and-writing",
+        "title": "AI discourse and blog planning",
+        "description": "Two-part blog series outline, Hank Green case, TailTag, Paint.NET harassment, AI policy drafting",
+        "percent": 12
+      },
+      {
+        "id": "language-and-culture",
+        "title": "Language, slang, and cultural questions",
+        "description": "Blunder etymology, shitshow explainer, Rorschach pronunciation, CC licensing explainer, idioms",
+        "percent": 8
+      }
+    ],
+    "aboutYourTime": [
+      {
+        "title": "Keep pushing the EDSP application through the registrar maze.",
+        "body": "You tracked the grading-scale mismatch across four separate threads, emailed RWO3 twice, and got a confirmed 'LGU scholarship doesn't conflict' answer before submitting — all while exam week kept shifting under you."
+      },
+      {
+        "title": "The bus factor project is still sitting in 'thinking out loud' mode.",
+        "body": "You opened it in July with the Atmosphere Discourse draft and the selectorate-theory reframe, then mentioned it again when SourceHut's policy dropped — but no public post or survey has shipped yet."
+      },
+      {
+        "title": "Your NixOS config keeps growing one fix at a time.",
+        "body": "Unfree-package flake, Flatpak font bindfs mount, Git credential helper scoping, Cloudflare Tunnel SSH — each started as a single irritation and ended with a committed module or a TODO note for the next rebuild."
+      }
+    ],
+    "worthThinkingAbout": [
+      {
+        "title": "Most of your Claude sessions start after 22:00.",
+        "body": "39 of 87 conversations began between 22:00 and 04:00. Your median session runs over two hours. The heaviest threads — OWWA, the blog series outline, the career-doubt vent — all started past midnight.",
+        "action": "reflect",
+        "prompt": "late-night session pattern"
+      }
+    ],
+    "expandingYourSkills": [
+      {
+        "skill": "delegation",
+        "title": "Research goes to Claude, but every decision leaves through a human gate.",
+        "body": "You'd pull scholarship eligibility rules, API pricing tables, and DNS specs through Claude, then email RWO3 or check the OWWA portal yourself before entering a single field — the EDSP grading-scale thread and the Google One support ticket both followed that shape.",
+        "action": null,
+        "prompt": null
+      },
+      {
+        "skill": "description",
+        "title": "Your technical threads open with setup, constraint, and goal before the question.",
+        "body": "The Anubis/Caddy thread opened with your Cloudflare Tunnel topology and NixOS stack; the unfree-packages thread opened with your flake structure and 'trial before commit' workflow. When you skipped one of those pieces, you'd add it in the next message unprompted.",
+        "action": "create-project",
+        "prompt": "NixOS homelab config"
+      },
+      {
+        "skill": "discernment",
+        "title": "You catch when a number doesn't match the source it claims to come from.",
+        "body": "You spotted that STI's real grading table didn't match the 'standard PH transmutation' formula used for your OWWA percentage estimate, and flagged it back to RWO3 with the handbook attached before the application closed.",
+        "action": null,
+        "prompt": null
+      },
+      {
+        "skill": "diligence",
+        "title": "Contracts and IDs get redacted before they reach any chat window.",
+        "body": "You described your dad's employment contract by field names and amounts without attaching the scan, named the fields you were withholding ('Iqama ID, bank account, work phone'), and asked how to handle redaction for future documents — all before being prompted to.",
+        "action": null,
+        "prompt": null
+      }
+    ],
+    "supportNote": "## If you'd like to talk to someone\n\nYou can reach the 988 Suicide & Crisis Lifeline anytime, by phone or text.",
+    "dailyActivity": [
+      {
+        "date": "Oct 1 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 2 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 3 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 4 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 5 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 6 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 7 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 8 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 9 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 10 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 11 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 12 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 13 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 14 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 15 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 16 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 17 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 18 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 19 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 20 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 21 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 22 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 23 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 24 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 25 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 26 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 27 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 28 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 29 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 30 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Oct 31 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 1 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 2 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 3 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 4 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 5 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 6 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 7 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 8 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 9 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 10 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 11 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 12 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 13 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 14 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 15 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 16 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 17 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 18 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 19 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 20 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 21 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 22 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 23 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 24 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 25 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 26 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 27 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 28 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 29 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Nov 30 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 1 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 2 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 3 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 4 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 5 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 6 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 7 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 8 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 9 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 10 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 11 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 12 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 13 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 14 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 15 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 16 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 17 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 18 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 19 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 20 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 21 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 22 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 23 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 24 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 25 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 26 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 27 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 28 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 29 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 30 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Dec 31 2025",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jan 31 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 6 2026",
+        "conversations": 3,
+        "sessionMinutes": 720,
+        "turns": 1,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 7 2026",
+        "conversations": 1,
+        "sessionMinutes": 181,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 8 2026",
+        "conversations": 3,
+        "sessionMinutes": 486,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 16 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 17 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Feb 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 14 2026",
+        "conversations": 1,
+        "sessionMinutes": 158,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 27 2026",
+        "conversations": 2,
+        "sessionMinutes": 17,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Mar 31 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Apr 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "May 31 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 15 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 20 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 21 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jun 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 2 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 6 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 8 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 10 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 13 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 14 2026",
+        "conversations": 2,
+        "sessionMinutes": 277,
+        "turns": 29,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 15 2026",
+        "conversations": 5,
+        "sessionMinutes": 747,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 16 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 17 2026",
+        "conversations": 1,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 18 2026",
+        "conversations": 3,
+        "sessionMinutes": 147,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 20 2026",
+        "conversations": 3,
+        "sessionMinutes": 484,
+        "turns": 9,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 21 2026",
+        "conversations": 4,
+        "sessionMinutes": 506,
+        "turns": 6,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 23 2026",
+        "conversations": 3,
+        "sessionMinutes": 484,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 24 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 8,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 26 2026",
+        "conversations": 2,
+        "sessionMinutes": 480,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 27 2026",
+        "conversations": 2,
+        "sessionMinutes": 43,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 29 2026",
+        "conversations": 1,
+        "sessionMinutes": 4,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Jul 31 2026",
+        "conversations": 1,
+        "sessionMinutes": 3,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 1 2026",
+        "conversations": 1,
+        "sessionMinutes": 2,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 2 2026",
+        "conversations": 2,
+        "sessionMinutes": 480,
+        "turns": 4,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 4 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 5 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 6 2026",
+        "conversations": 3,
+        "sessionMinutes": 282,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 7 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 8 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 7,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 9 2026",
+        "conversations": 1,
+        "sessionMinutes": 130,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 10 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 3,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 11 2026",
+        "conversations": 3,
+        "sessionMinutes": 266,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 12 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 13 2026",
+        "conversations": 2,
+        "sessionMinutes": 11,
+        "turns": 1.5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 15 2026",
+        "conversations": 2,
+        "sessionMinutes": 243,
+        "turns": 2.5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 16 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 1,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 17 2026",
+        "conversations": 1,
+        "sessionMinutes": 11,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 18 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 20 2026",
+        "conversations": 1,
+        "sessionMinutes": 84,
+        "turns": 5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 21 2026",
+        "conversations": 1,
+        "sessionMinutes": 13,
+        "turns": 4,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 22 2026",
+        "conversations": 1,
+        "sessionMinutes": 27,
+        "turns": 3,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 24 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 29 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 7,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 30 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Aug 31 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 3,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 1 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 2 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 3 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 4 2026",
+        "conversations": 2,
+        "sessionMinutes": 21,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 5 2026",
+        "conversations": 2,
+        "sessionMinutes": 225,
+        "turns": 3,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 6 2026",
+        "conversations": 2,
+        "sessionMinutes": 2,
+        "turns": 1.5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 7 2026",
+        "conversations": 2,
+        "sessionMinutes": 245,
+        "turns": 3.5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 8 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 30,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 9 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 10 2026",
+        "conversations": 1,
+        "sessionMinutes": 240,
+        "turns": 6,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 11 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 12 2026",
+        "conversations": 4,
+        "sessionMinutes": 545,
+        "turns": 4.8,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 13 2026",
+        "conversations": 1,
+        "sessionMinutes": 29,
+        "turns": 6,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 14 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 15 2026",
+        "conversations": 1,
+        "sessionMinutes": 2,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 16 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 17 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 18 2026",
+        "conversations": 1,
+        "sessionMinutes": 5,
+        "turns": 2,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 19 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 20 2026",
+        "conversations": 2,
+        "sessionMinutes": 57,
+        "turns": 5.5,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 21 2026",
+        "conversations": 1,
+        "sessionMinutes": 1,
+        "turns": 1,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 22 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 23 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 24 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 25 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 26 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 27 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 28 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 29 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      },
+      {
+        "date": "Sep 30 2026",
+        "conversations": 0,
+        "sessionMinutes": 0,
+        "turns": null,
+        "timeSpentMinutes": null
+      }
+    ]
+  },
+  "markdown": null,
+  "usageStats": {
+    "conversationCount": 87,
+    "coworkCount": 0,
+    "daysActive": 51,
+    "medianSessionMinutes": 133,
+    "peakHour": 23,
+    "peakDay": 6,
+    "hourlyCounts": [
+      9,
+      5,
+      5,
+      3,
+      2,
+      0,
+      0,
+      0,
+      0,
+      3,
+      9,
+      3,
+      4,
+      2,
+      6,
+      3,
+      0,
+      2,
+      2,
+      7,
+      2,
+      1,
+      8,
+      11
+    ],
+    "dailyCounts": [
+      15,
+      13,
+      12,
+      7,
+      11,
+      12,
+      17
+    ],
+    "totalSessionMinutes": null
+  },
+  "reflectionUuid": "ba3f3a65-b55a-4dc7-85f1-30b925c54f66"
+}
